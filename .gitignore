@@ -1,0 +1,46 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+*.profraw
+*.profdata
+
+# Benchmarks
+/benches/target/
+criterion/
+
+# Documentation
+/target/doc/
+
+# Local configuration
+.env
+config.local.toml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift/Xcode
+xcuserdata/
+*.xcworkspace
+DerivedData/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Build artifacts
+*.dylib
+*.so
+*.a
